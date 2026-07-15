@@ -67,20 +67,45 @@ width="200"
 </section>
 
 <section>
+    <h2>Pesquisar projeto</h2>
+<form action="/pesquisar" method="get">
 
-<form>
+<input type="text"
+placeholder="Pesquise um projeto aqui"
+name="projeto"
+
+>
+<button>Pesquisar</button>
+
+</form>
+</section>
+
+
+
+<section>
+
+<form action="/login" method="post">
+
 <h2>Login</h2>
+
     <label>Email
         <input type="email"
-        placeholder="Digite aqui">
+        placeholder="Digite aqui"
+        name="email"
+        id="email"
+        >
     </label>
-<label>Senha
-<input type="password"
-placeholder="Digite aqui"
+
+<label>Senha    
+
+    <input type="password"
+    placeholder="Digite aqui"
+    name="senha"
+    id="senha"
 >
 </label>
 
-<button onclick="">Entrar</button>
+<button>Entrar</button>
     
 
 </form>
