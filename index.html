@@ -47,6 +47,10 @@ width="200"
 <main>
 
 <section>
+
+<fieldset>
+
+
 <h2>Sobre mim</h2>
 <p>Sou atiçado kkkk</p>
 </section>
@@ -77,6 +81,9 @@ name="projeto"
 >
 <button>Pesquisar</button>
 
+
+</fieldset>
+
 </form>
 </section>
 
@@ -84,9 +91,15 @@ name="projeto"
 
 <section>
 
+<br>
+
+
 <form action="/login" method="post">
 
-<h2>Login</h2>
+    <fieldset>
+
+    <legend>Login</legend>
+<br>
 
     <label for="email">
         Email
@@ -120,6 +133,7 @@ name="projeto"
     Entrar
 </button>
     
+</fieldset>
 
 </form>
 
@@ -127,9 +141,13 @@ name="projeto"
 
 <br>
 
+
 <section>
     
   <form action="/contato" method="post">
+
+<fieldset>
+    
 
      <h2>Contato</h2>
 <label for="contato"> Mensagem
@@ -152,6 +170,8 @@ id="contato" >
     <button type="submit"> Enviar </button>
 
 
+</fieldset>
+
   </form>
 
 </section>
@@ -159,6 +179,8 @@ id="contato" >
 
 <section>
   <form>
+
+
 
     <h2>Linguagem favorita</h2>
 
@@ -202,6 +224,8 @@ required
 
 <form action="/nivel"  method="post">
 
+<fieldset>
+
 <br>
 <h2>Nível de programação</h2>
 
@@ -223,6 +247,8 @@ required
 
 <button type="submit">Enviar</button>
 
+</fieldset>
+
 </form>
 </section>
 
@@ -230,41 +256,56 @@ required
 
  <section>
 
-<form action="/nivelRadio" method="post">
+<form action="/tecnologias" method="post">
 
-    <h2>Escolha o nivel de programador(usando radio agr)</h2>
+<fieldset>
+
+    <h2>Tecnologias que voce conhece</h2>
 
     <input
-     type="radio"
-     name="nivel"
-     id="iniciante"
-     value="iniciante"
+     type="checkbox"
+     name="tecnologias"
+     id="html"
+     value="html"
      checked
     >
 
-<label for="iniciante">Iniciante</label>
+<label for="html">HTML</label>
 
 <input
-type="radio"
-name="nivel"
-id="intermediario"
-value="intermediario"
+checked
+type="checkbox"
+name="tecnologias"
+id="css"
+value="css"
 >
 
-<label for="intermediario">Intermediario</label>
+<label for="css">CSS</label>
 
 <input
-type="radio"
-name="nivel"
-id="avancado"
-value="avancado"
+type="checkbox"
+name="tecnologias"
+id="js"
+value="js"
 >
 
-<label for="avancado">Avançado</label>
+<label for="js">JavaScript</label>
+
+<input
+type="checkbox"
+name="tecnologias"
+id="react"
+value="react"
+>
+
+<label for="react">React</label>
 
 <br> <br>
 <button type="submit">Enviar</button>
 
+
+
+</fieldset>
 
 </form>
 </section>
