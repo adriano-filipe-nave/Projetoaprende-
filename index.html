@@ -165,14 +165,20 @@ id="contato" >
 <label for="linguagem">
     
     Selecione
-
+<br>
 </label>
 
 <select
 name="linguagem"
 id="linguagem"
+required
 >
-       <option value="HTML">HTML</option>
+    <option 
+    selected
+     disabled
+     > Escolha uma linguagem </option>
+
+    <option value="HTML">HTML</option>
 
     <option value="CSS">CSS</option>
 
@@ -182,13 +188,86 @@ id="linguagem"
 
 </select>
 
-
+<button type="submit">Enviar</button>
 
   </form>
 
-
 </section>
 
+
+<br>
+
+<section>
+
+
+<form action="/nivel"  method="post">
+
+<br>
+<h2>Nível de programação</h2>
+
+<label for="nivel">Selecione</label>
+<br>
+
+<select
+name="nivel"
+id="nivel"
+required
+>
+<option value=""  selected  disabled>Escolha o seu nível</option>
+
+<option value="Jr">Junior</option>
+<option value="Pl">Pleno</option>
+<option value="Sn">Sênior</option>
+
+</select>
+
+<button type="submit">Enviar</button>
+
+</form>
+</section>
+
+ <br>
+
+ <section>
+
+<form action="/nivelRadio" method="post">
+
+    <h2>Escolha o nivel de programador(usando radio agr)</h2>
+
+    <input
+     type="radio"
+     name="nivel"
+     id="iniciante"
+     value="iniciante"
+     checked
+    >
+
+<label for="iniciante">Iniciante</label>
+
+<input
+type="radio"
+name="nivel"
+id="intermediario"
+value="intermediario"
+>
+
+<label for="intermediario">Intermediario</label>
+
+<input
+type="radio"
+name="nivel"
+id="avancado"
+value="avancado"
+>
+
+<label for="avancado">Avançado</label>
+
+<br> <br>
+<button type="submit">Enviar</button>
+
+
+</form>
+</section>
 
 
 
