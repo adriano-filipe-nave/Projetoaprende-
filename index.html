@@ -28,12 +28,68 @@ width="200"
 
 <head>
     <title>Portifolio - atiçado</title>
+
+
+    <style>
+    h2 {
+        color: purple;
+        background-color: blanchedalmond;
+    }
+section p {
+    color: rgb(220, 45, 226);
+}
+li {
+    color: blue;
+}
+
+button {
+    background-color: black;
+    color: white;
+}
+
+.searchButton {
+    background-color: beige;
+    color: rgb(20, 99, 74);
+}
+
+.botao-atiçado {
+    background-color: rgb(241, 167, 167);
+    color: rgb(10, 10, 22);
+}
+
+nav {
+    
+  display: flex; 
+  padding: 10px;
+   gap: 20px;
+}
+
+body {
+    background-color: aliceblue;
+}
+
+a {
+    color: red;
+}
+
+#email {
+    background-color: rgb(247, 247, 174);
+}
+
+#senha {
+    background-color: rgb(204, 228, 216);
+}
+
+    </style>
+
+
 </head>
 
 <body>
 <header>
 
-<nav style="display: flex; padding: 10px; gap: 20px;">
+<nav>
+
  <a href="#">Inicio</a>
  <a href="#">Sobre mim</a>
  <a href="#">Projetos</a>
@@ -53,13 +109,20 @@ width="200"
 
 <h2>Sobre mim</h2>
 <p>Sou atiçado kkkk</p>
+
+   </fieldset>
+
 </section>
 
 <section>
+<fieldset>
+
     <h2>Meus objetivos</h2>
     <p>Ficar bigode</p>
 
+</fieldset>
 </section>
+
 
 <section>
     <h2>Quero aprender isso</h2>
@@ -71,6 +134,8 @@ width="200"
 </section>
 
 <section>
+<fieldset>
+
     <h2>Pesquisar projeto</h2>
 <form action="/pesquisar" method="get">
 
@@ -79,7 +144,7 @@ placeholder="Pesquise um projeto aqui"
 name="projeto"
 
 >
-<button>Pesquisar</button>
+<button class="searchButton">Pesquisar</button>
 
 
 </fieldset>
@@ -129,7 +194,9 @@ name="projeto"
     maxlength="15"
 >
 <br>
-<button type="submit">
+<button 
+class="botao-atiçado"
+type="submit">
     Entrar
 </button>
     
